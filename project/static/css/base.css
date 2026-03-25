@@ -1,0 +1,29 @@
+body {
+    color: #ffffff !important;
+}
+
+.hero.is-custom {
+    background: radial-gradient(circle at center, #000000 0%, #434343 100%);
+    background-size: 200% 200%;
+    animation: gradientAnimation 3s normal infinite;
+    color: #ffffff !important
+}
+
+h1.title,
+h2.subtitle {
+    color: #ffffff !important;
+}
+
+@keyframes gradientAnimation {
+    0% {
+        background-position: 0% 10%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 10%;
+    }
+}
